@@ -26,8 +26,7 @@
   #text(size: 22pt, weight: "bold")[Timothy Waldin]
   #v(-2pt)
   San Francisco, CA |
-  #link("mailto:timothy@waldin.net")[timothy\@waldin.net] |
-  (415) 676-9427 \
+  #link("mailto:timothy@waldin.net")[timothy\@waldin.net] \
   #link("https://linkedin.com/in/twaldin")[linkedin.com/in/twaldin] |
   #link("https://github.com/twaldin")[github.com/twaldin] |
   #link("https://x.com/twaldin")[x.com/twaldin] |
